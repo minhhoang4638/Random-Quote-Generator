@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+}
+
+.app {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  color: #52634c;
+}
+
+.quote-card {
+  min-height: 220px;
+  padding: 40px 28px;
+  margin: 28px 0 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #fffefa;
+  border: 1px solid #e6e0d5;
+  border-radius: 8px;
+}
+
+blockquote {
+  margin: 0;
+  font: 28px/1.4 Georgia, serif;
+}
+
+.author {
+  margin-top: 20px;
+  color: #77796f;
+}
+
+.error {
+  color: #a64b3f;
+}
+
+button {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 4px;
+  background: #52634c;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
